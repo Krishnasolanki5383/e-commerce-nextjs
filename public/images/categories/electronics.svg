@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="480" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" rx="18" fill="url(#cbg)" />
+  <circle cx="430" cy="40" r="90" fill="#FFFFFF" fill-opacity="0.08" />
+  <circle cx="60" cy="230" r="80" fill="#FFFFFF" fill-opacity="0.06" />
+  
+      <rect x="275" y="54" width="142" height="94" rx="10" fill="#0F172A" />
+      <rect x="282" y="61" width="128" height="80" rx="5" fill="#60A5FA" />
+      <rect x="258" y="150" width="176" height="14" rx="6" fill="#E2E8F0" />
+      <rect x="236" y="102" width="54" height="96" rx="10" fill="#1E293B" stroke="#93C5FD" stroke-width="2" />
+      <rect x="242" y="108" width="42" height="82" rx="6" fill="#818CF8" />
+      <circle cx="408" cy="186" r="24" fill="#38BDF8" />
+    
+  <rect x="28" y="34" width="112" height="26" rx="13" fill="#DBEAFE" />
+  <text x="84" y="51" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E40AF">CATEGORY</text>
+  <text x="28" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">Electronics</text>
+  <text x="28" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#F8FAFC" fill-opacity="0.9">Mobile, Laptops, Audio & Cameras</text>
+</svg>

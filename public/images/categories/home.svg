@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="480" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#92400E" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" rx="18" fill="url(#cbg)" />
+  <circle cx="430" cy="40" r="90" fill="#FFFFFF" fill-opacity="0.08" />
+  <circle cx="60" cy="230" r="80" fill="#FFFFFF" fill-opacity="0.06" />
+  
+      <ellipse cx="364" cy="198" rx="44" ry="10" fill="#0F172A" fill-opacity="0.25" />
+      <path d="M358 194 L332 126 L372 86" stroke="#FEF3C7" stroke-width="8" stroke-linecap="round" fill="none" />
+      <path d="M362 80 L414 102 L396 132 L352 108 Z" fill="#FDE047" />
+      <rect x="282" y="138" width="44" height="62" rx="10" fill="#FDBA74" />
+      <circle cx="304" cy="138" r="14" fill="#22C55E" />
+    
+  <rect x="28" y="34" width="112" height="26" rx="13" fill="#FEF3C7" />
+  <text x="84" y="51" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#92400E">CATEGORY</text>
+  <text x="28" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">Home & Living</text>
+  <text x="28" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#F8FAFC" fill-opacity="0.9">Lighting, Kitchen, Furniture & Decor</text>
+</svg>
